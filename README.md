@@ -53,3 +53,12 @@ out_improved = imsharpen(out_improved, "Radius", 1, "Amount", 0.4);
 | Input | Dark + noisy | Network output | My improved output |
 |---|---|---|---|
 | ![](1_input.png) | ![](2_dark_noisy.png) | ![](3_enhanced_network.png) | ![](4_enhanced_improved.png) |
+
+![Comparison](comparison.png)
+
+## How to run
+1. Put `Example_03.png` (or your own image) in the same folder as the script.
+2. Open `lab10_lowlight_sid.m` in MATLAB and click **Run**.
+3. Result images are saved in the `results` folder.
+
+Requires: MATLAB with Image Processing Toolbox and Deep Learning Toolbox.
